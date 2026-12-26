@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Si-Xiang Chen</title>
+  <meta name="description" content="Si-Xiang Chen — Undergraduate Researcher in Robotics, Passivity-Based Control, and Humanoid Systems at Guangdong University of Technology (Rank 1/352, GPA 4.52/5.0).">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Si-Xiang Chen | Robotics &amp; Control">
+  <meta property="og:description" content="Passivity-based real-time 1 kHz force control, 22-DOF humanoid sim-to-real deployment, and safe physical human-robot interaction.">
+
+  <link rel="stylesheet" href="assets/css/style.css?v=20261226e">
+  <script defer src="assets/js/site-config.js?v=20261226e"></script>
+  <script defer src="assets/js/main.js?v=20261226e"></script>
+</head>
+<body>
+  <div class="page-wrap">
+    <!-- 极简顶部锚点导航 -->
+    <nav class="top-nav" aria-label="Primary">
+      <a href="#news">News</a>
+      <a href="#research">Research</a>
+      <a href="#honors">Honors</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+    </nav>
+
+    <!-- ===================================================================
+         Hero（Jon Barron × Zipeng Fu 经典极简单栏左文右图）
+         =================================================================== -->
+    <header id="about" class="hero">
+      <div class="hero-main">
+        <h1 class="hero-name">
+          Si-Xiang Chen <span class="zh" lang="zh-Hans">陈思祥</span>
+        </h1>
+
+        <div class="hero-bio">
+          <p>
+            I am a junior undergraduate in Automation (Honors Innovation Class) at
+            <strong>Guangdong University of Technology (GDUT)</strong>, ranking
+            <strong>1 / 352</strong> (Top 0.3%) with a cumulative GPA of
+            <strong>4.52 / 5.0</strong> (average score 95.19/100) and consecutive
+            <strong>China National Scholarships</strong> (2025, 2026).
+          </p>
+          <p>
+            My research focuses on bridging <strong>provably safe real-time control theory</strong>
+            with <strong>reproducible open robotic hardware</strong>, including passivity-based
+            force control, safe physical human–robot interaction (pHRI), and sim-to-real deployment
+            for legged and manipulation systems.
+          </p>
+        </div>
+
+        <div class="hero-note">
+          <strong>2028 Graduate Admission:</strong> Seeking M.S. or Direct Ph.D. admission via the 2027 recommendation-exempt track in Robotics, Control Science &amp; Engineering, and Embodied AI.
+        </div>
+
+        <div class="hero-links">
+          <a id="btn-email" href="mailto:1165316674@qq.com">Email</a>
+          <span class="sep">/</span>
+          <button id="btn-copy-email" class="link-btn" type="button">Copy Email</button>
+          <span class="sep">/</span>
+          <a id="btn-cv-en" href="assets/cv/SiXiang_Chen_CV_Public.pdf" target="_blank" rel="noopener noreferrer">CV (EN)</a>
+          <span class="sep">/</span>
+          <a id="btn-cv-zh" href="assets/cv/SiXiang_Chen_CV_CN_Public.pdf" target="_blank" rel="noopener noreferrer">中文简历</a>
+          <span class="sep">/</span>
+          <a id="btn-github" href="https://github.com/Chen-dll" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span id="scholar-sep" class="sep" hidden>/</span>
+          <a id="btn-scholar" href="#" target="_blank" rel="noopener noreferrer" hidden>Google Scholar</a>
+          <span id="copy-feedback" class="copy-toast" aria-live="polite"></span>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <img id="profile-photo" src="assets/media/profile.jpg?v=20261226e" alt="Si-Xiang Chen" loading="eager">
+      </div>
+    </header>
+
+    <!-- ===================================================================
+         News 时间轴
+         =================================================================== -->
+    <section id="news" class="section">
+      <h2 class="section-title">News</h2>
+      <ul class="news-list">
+        <li class="news-item">
+          <span class="news-date">[2026.12]</span>
+          <span>First-author manuscript on safe 1 kHz redundant-arm pHRI control submitted to <strong>IEEE T-ASE</strong> (currently under double-blind review).</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">[2026.12]</span>
+          <span>Awarded the <strong>China National Scholarship</strong> for the second consecutive year (2025, 2026) and Regional 2nd Prize (Team Leader) in the China Sensor Innovation Competition.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">[2026.10]</span>
+          <span>Passed mid-term review as Principal Investigator of our university innovation project on humanoid visual perception.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">[2026.08]</span>
+          <span>Received <strong>official name acknowledgment</strong> from the <a href="https://github.com/HybridRobotics/berkeley-humanoid-lite/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">Berkeley Humanoid Lite</a> project for full-stack hardware reproduction and community debugging.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">[2026.08]</span>
+          <span>Won consecutive Provincial 2nd Prizes (Team Leader, 2025 &amp; 2026) in the National Undergraduate Electronics Design Contest.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===================================================================
+         Research & Selected Robotics Systems（经典左媒体右文字双栏）
+         =================================================================== -->
+    <section id="research" class="section">
+      <h2 class="section-title">Research &amp; Robotics Systems</h2>
+      <p class="section-desc">
+        Representative work across real-time passivity-based control and full-stack humanoid hardware. Manuscript details are generalized during IEEE T-ASE double-blind review.
+      </p>
+
+      <div class="pub-list">
+        <!-- 代表作 1：IEEE T-ASE（严格双盲安全预览） -->
+        <article class="pub-row is-highlight">
+          <div class="pub-media">
+            <img
+              src="assets/media/energy-governor-schematic.svg"
+              alt="Conceptual control schematic of the 1 kHz energy-aware path governor"
+              loading="lazy"
+            >
+            <div class="pub-media-cap">1 kHz Safe pHRI · Concept Preview</div>
+          </div>
+
+          <div class="pub-body">
+            <h3 id="pub1-title" class="pub-title">
+              Energy-Aware Path Governance for Safe 1 kHz Physical Human-Robot Interaction on Redundant Manipulators
+            </h3>
+            <p id="pub1-authors" class="pub-authors">
+              <strong>Si-Xiang Chen</strong> (First Author) · <em>co-authors withheld for double-blind review</em>
+            </p>
+            <p id="pub1-venue" class="pub-venue">
+              <em>IEEE Transactions on Automation Science and Engineering (IEEE T-ASE)</em>
+              <span class="status-tag">Under Double-Blind Review</span>
+            </p>
+
+            <div id="pub1-blind-actions" class="pub-links">
+              <span class="muted-tag">[paper withheld]</span>
+              <span class="muted-tag">[code withheld]</span>
+              <button id="btn-blind-policy" class="link-btn" type="button" aria-expanded="false" aria-controls="blind-policy-drawer">
+                [double-blind notice]
+              </button>
+              <a id="btn-advisor-email" href="mailto:1165316674@qq.com?subject=Advisor%20Inquiry%20-%20Si-Xiang%20Chen">[advisor walkthrough]</a>
+            </div>
+
+            <div id="pub1-accepted-actions" class="pub-links" hidden>
+              <a id="pub1-pdf-link" href="#" target="_blank" rel="noopener noreferrer" hidden>[paper]</a>
+              <a id="pub1-code-link" href="#" target="_blank" rel="noopener noreferrer" hidden>[code]</a>
+            </div>
+
+            <p id="pub1-summary" class="pub-summary">
+              Three-layer closed-form path governor combining error-admissible speed limiting, reservation-compatible rate selection, and positive power regulation. Guarantees finite-time posture completion and interaction port passivity without altering legacy paths, compliant impedance gains, or online numerical optimization. Validated across 37 trials at 1 kHz on a 7-DOF Franka Emika Panda (&lt;3.0 mm error, 37/37 zero safety stops, &gt;60% opposing contact work reduction).
+            </p>
+
+            <div id="blind-policy-drawer" class="blind-drawer" hidden>
+              <p>
+                <strong>Double-Blind Compliance:</strong> To respect IEEE T-ASE double-blind review policy, the exact manuscript title, co-author list, preprint PDF, and private code repository are withheld from this public homepage until acceptance.
+              </p>
+              <p>
+                Prospective graduate advisors may click <em>[advisor walkthrough]</em> above to request a private technical summary via email.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 代表作 2：Berkeley Humanoid Lite + 轻研人形（100% 原创 58s 全英文视频直播） -->
+        <article class="pub-row">
+          <div id="humanoid-media-slot" class="pub-media pub-media--video">
+            <video
+              controls
+              playsinline
+              preload="metadata"
+              poster="assets/media/humanoid-poster.jpg?v=20261226e"
+            >
+              <source src="assets/media/humanoid-demo.mp4?v=20261226e" type="video/mp4">
+            </video>
+            <div class="pub-media-cap">58s Original Build &amp; Real-Robot Demo</div>
+          </div>
+
+          <div class="pub-body">
+            <h3 class="pub-title">
+              Berkeley Humanoid Lite: 22-DOF Full-Stack Reproduction &amp; Open Testbed Extension
+            </h3>
+            <p class="pub-authors">
+              <strong>Si-Xiang Chen</strong> (Independent Project Lead) · Autonomous Robotics Lab, GDUT
+            </p>
+            <p class="pub-venue">
+              May 2025 – Aug. 2026
+              <span class="status-tag status-tag--green">Official Name Acknowledgment</span>
+            </p>
+
+            <div class="pub-links">
+              <a id="btn-berkeley-release" href="https://github.com/HybridRobotics/berkeley-humanoid-lite/releases/tag/v1.1.0" target="_blank" rel="noopener noreferrer">[official acknowledgment]</a>
+              <a href="assets/media/humanoid-demo.mp4?v=20261226e" target="_blank" rel="noopener noreferrer">[full video (58s)]</a>
+            </div>
+
+            <ul class="pub-bullets">
+              <li><strong>Hardware Build:</strong> Independently reproduced a 22-DOF bipedal robot from scratch—3D-printed 15:1 cycloidal actuators, STM32G431 FOC ESCs, AS5600 encoders, 4× CAN wiring, and calibrated URDF/MJCF/USD models.</li>
+              <li><strong>Sim-to-Real Deployment:</strong> Trained whole-body balance RL policies in Isaac Sim, cross-validated in MuJoCo, and achieved stable standing on physical hardware; received official name acknowledgment for community debugging.</li>
+              <li><strong>Platform Extension:</strong> Integrated visual perception as PI of a university innovation project (passed mid-term) and organized the <em>Qingyan Humanoid</em> open testbed supporting onboard policy deployment, multimodal sensing, and bimanual teleoperation.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- 预留进行中项目：2027.01 - 2027.04 具身喂养机器人 -->
+        <article class="pub-row">
+          <div id="feeding-media-slot" class="pub-media">
+            <img
+              src="assets/media/feeding-poster.svg"
+              alt="Embodied Robot-Assisted Feeding milestone (2027.01 - 2027.04)"
+              loading="lazy"
+            >
+            <div class="pub-media-cap">Hardware Demo · Scheduled Spring 2027</div>
+          </div>
+
+          <div class="pub-body">
+            <h3 class="pub-title">
+              Embodied Robot-Assisted Feeding via Safe Compliant Physical Interaction
+            </h3>
+            <p class="pub-authors">
+              <strong>Si-Xiang Chen</strong> (Project Lead) · Autonomous Robotics Lab, GDUT
+            </p>
+            <p class="pub-venue">
+              Jan. 2027 – Apr. 2027
+              <span class="status-tag status-tag--amber">Ongoing Milestone</span>
+            </p>
+            <p class="pub-summary">
+              Integrating RGB-D food acquisition and peri-oral pose estimation with passivity-preserving compliant trajectory execution to ensure force-bounded, safe close-proximity assistive delivery. Hardware evaluation videos will be added upon completion.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Honors & Selected Competitions
+         =================================================================== -->
+    <section id="honors" class="section">
+      <h2 class="section-title">Selected Honors &amp; Competitions</h2>
+      <ul class="clean-list">
+        <li>
+          <span class="meta">2025, 2026</span>
+          <span><strong>China National Scholarship</strong> (Consecutive 2x) · Ministry of Education of China</span>
+        </li>
+        <li>
+          <span class="meta">2025, 2026</span>
+          <span><strong>Provincial 2nd Prize (2x, Team Leader)</strong>, National Undergraduate Electronics Design Contest <span class="sub">· Dual-axis vision auto-aiming &amp; mobile ball-balancing robot</span></span>
+        </li>
+        <li>
+          <span class="meta">2025, 2026</span>
+          <span><strong>South China 2nd &amp; 3rd Prizes (Team Leader)</strong>, National Embedded Chip &amp; System Design Contest <span class="sub">· STM32F407 multi-sensor wearable hand controller</span></span>
+        </li>
+        <li>
+          <span class="meta">2025, 2026</span>
+          <span><strong>South China 2nd Prize (2x) &amp; 3rd Prize (Team Leader)</strong>, China (Int'l) Sensor Innovation Competition</span>
+        </li>
+        <li>
+          <span class="meta">2025, 2026</span>
+          <span><strong>Provincial Grand Prize (3x, Team Leader)</strong>, National 3D Digital Innovation Design Competition</span>
+        </li>
+        <li>
+          <span class="meta">2024, 2025</span>
+          <span><strong>Provincial 1st &amp; 3rd Prizes</strong>, Chinese Mathematics Competitions (CMC)</span>
+        </li>
+        <li>
+          <span class="meta">2025, 2026</span>
+          <span><strong>National 2nd Prize (2x)</strong>, <em>The World of English</em> Collegiate Translation Contest · CET-4 <strong>611</strong> (Spoken: Good), CET-6 <strong>502</strong></span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ===================================================================
+         Education
+         =================================================================== -->
+    <section id="education" class="section">
+      <h2 class="section-title">Education</h2>
+      <div class="edu-row">
+        <span class="edu-school">Guangdong University of Technology (GDUT), Guangzhou, China</span>
+        <span class="edu-time">Sept. 2024 – June 2028 (Expected)</span>
+      </div>
+      <p class="edu-detail">
+        B.Eng. in Automation (2024 Honors Innovation Class), School of Automation · Control Science &amp; Engineering: Grade A-
+      </p>
+      <p class="edu-detail">
+        <strong>Rank: 1 / 352 (Top 0.3%)</strong> · <strong>GPA: 4.52 / 5.0</strong> · Average Score: 95.19 / 100 · Selected Courses: Probability (100), Complex Variables (98), Signals &amp; Systems (98), Power Electronics (96), Robotics (96).
+      </p>
+    </section>
+
+    <!-- ===================================================================
+         Technical Skills
+         =================================================================== -->
+    <section id="skills" class="section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-lines">
+        <p><strong>Control &amp; Software:</strong> C++, Python, ROS 2, MATLAB, libfranka, 1 kHz real-time torque control, passivity-based &amp; energy-tank nonlinear control.</p>
+        <p><strong>Simulation &amp; AI Tools:</strong> Isaac Sim / Isaac Lab RL training, MuJoCo sim-to-sim verification, ONNX deployment, AI-assisted coding &amp; LLM workflows.</p>
+        <p><strong>Hardware &amp; Embedded:</strong> 7-DOF Franka Emika Panda, 22-DOF bipedal humanoid assembly &amp; FOC commissioning, STM32 / MSPM0 firmware, PCB design.</p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         Footer
+         =================================================================== -->
+    <footer class="site-footer">
+      <span>Si-Xiang Chen · Last updated December 2026</span>
+      <span>Minimalist academic layout inspired by Jon Barron &amp; robotics research homepages</span>
+    </footer>
+  </div>
+</body>
+</html>

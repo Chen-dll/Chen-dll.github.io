@@ -1,0 +1,531 @@
+/* ==========================================================================
+   极简顶级机器人学者主页样式表
+   设计参考：Jon Barron (jonbarron.info) × Zipeng Fu (Stanford SAIL) × Guanya Shi (CMU RI)
+   核心原则：纯白纸感、840px 优雅单栏、无重框卡片堆砌、高密度清晰层级、视频即点即播
+   ========================================================================== */
+
+:root {
+  --bg: #ffffff;
+  --text: #1f2328;
+  --text-muted: #57606a;
+  --text-light: #76808a;
+  --link: #1772d0;
+  --link-hover: #f09228;
+  --accent-soft: #f6f8fa;
+  --border: #eaecef;
+  --highlight-bg: #fffdf5;
+  --highlight-border: #f2e4b8;
+  --font-sans: "Lato", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "PingFang SC", "Noto Sans CJK SC", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+  transition: color 120ms ease;
+}
+
+a:hover {
+  color: var(--link-hover);
+  text-decoration: none;
+}
+
+.page-wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 28px 24px 64px;
+}
+
+/* ==========================================================================
+   极简顶部导航（不压迫、不抢眼）
+   ========================================================================== */
+.top-nav {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+  padding-bottom: 18px;
+  margin-bottom: 24px;
+  border-bottom: 1px solid var(--border);
+  font-size: 14px;
+}
+
+.top-nav a {
+  color: var(--text-muted);
+}
+
+.top-nav a:hover {
+  color: var(--link);
+}
+
+/* ==========================================================================
+   Hero（Jon Barron / Zipeng Fu 经典左文右圆角头像布局）
+   ========================================================================== */
+.hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 210px;
+  gap: 36px;
+  align-items: center;
+  padding-bottom: 28px;
+}
+
+.hero-name {
+  margin: 0 0 12px;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  color: #111827;
+}
+
+.hero-name .zh {
+  font-size: 21px;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-left: 10px;
+}
+
+.hero-bio p {
+  margin: 0 0 12px;
+  text-align: left;
+}
+
+.hero-bio p:last-child {
+  margin-bottom: 0;
+}
+
+.hero-note {
+  margin-top: 12px;
+  padding: 9px 13px;
+  background: var(--accent-soft);
+  border-left: 3px solid var(--link);
+  font-size: 14px;
+  color: var(--text);
+}
+
+.hero-links {
+  margin-top: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 10px;
+  font-size: 14.5px;
+}
+
+.hero-links .sep {
+  color: #cbd5e1;
+  user-select: none;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  padding: 0;
+  font: inherit;
+  color: var(--link);
+  cursor: pointer;
+}
+
+.link-btn:hover {
+  color: var(--link-hover);
+}
+
+.copy-toast {
+  font-size: 12.5px;
+  color: #059669;
+  font-family: var(--font-mono);
+  margin-left: 4px;
+}
+
+.hero-photo {
+  width: 210px;
+  aspect-ratio: 4 / 5;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.08);
+  border: 1px solid var(--border);
+}
+
+.hero-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ==========================================================================
+   通用章节标题（纯排版层级，零多余装饰）
+   ========================================================================== */
+.section {
+  padding: 26px 0;
+  border-top: 1px solid var(--border);
+}
+
+.section-title {
+  margin: 0 0 16px;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  color: #111827;
+}
+
+.section-desc {
+  margin: -8px 0 18px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+/* ==========================================================================
+   News 时间轴（Zipeng Fu / Guanya Shi 标配）
+   ========================================================================== */
+.news-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.news-item {
+  display: grid;
+  grid-template-columns: 82px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  font-size: 14.5px;
+}
+
+.news-date {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+/* ==========================================================================
+   经典科研/项目行（Jon Barron 无重框左媒体右文字双栏）
+   ========================================================================== */
+.pub-list {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.pub-row {
+  display: grid;
+  grid-template-columns: 276px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  padding: 12px 14px;
+  margin: 0 -14px;
+  border-radius: 8px;
+  transition: background-color 140ms ease;
+}
+
+.pub-row.is-highlight {
+  background: var(--highlight-bg);
+  border: 1px solid var(--highlight-border);
+}
+
+.pub-media {
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: #f8fafc;
+}
+
+.pub-media--video {
+  background: #0b1220;
+}
+
+.pub-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.pub-media video,
+.pub-media iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: #0b1220;
+  object-fit: contain;
+  border: 0;
+}
+
+.pub-media-cap {
+  padding: 5px 8px;
+  font-size: 11.5px;
+  font-family: var(--font-mono);
+  color: var(--text-muted);
+  background: #f8fafc;
+  border-top: 1px solid var(--border);
+  text-align: center;
+}
+
+.pub-title {
+  margin: 0 0 4px;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: #111827;
+}
+
+.pub-authors {
+  margin: 0 0 3px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.pub-authors strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.pub-venue {
+  margin: 0 0 7px;
+  font-size: 14px;
+  color: var(--text);
+}
+
+.pub-venue .status-tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 1px 6px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  border-radius: 4px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  vertical-align: 1px;
+}
+
+.pub-venue .status-tag--green {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.pub-venue .status-tag--amber {
+  background: #fffbeb;
+  color: #b45309;
+}
+
+.pub-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  margin-bottom: 8px;
+  font-size: 13.5px;
+  font-family: var(--font-mono);
+}
+
+.pub-links .muted-tag {
+  color: var(--text-light);
+}
+
+.pub-summary {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.pub-bullets {
+  margin: 6px 0 0;
+  padding-left: 18px;
+  font-size: 13.8px;
+  line-height: 1.58;
+  color: var(--text-muted);
+}
+
+.pub-bullets li {
+  margin-bottom: 3px;
+}
+
+.pub-bullets strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.blind-drawer {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: #f8fafc;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.blind-drawer p {
+  margin: 0 0 6px;
+}
+
+.blind-drawer p:last-child {
+  margin-bottom: 0;
+}
+
+/* ==========================================================================
+   Awards & Honors / Education / Skills（紧凑清晰列表）
+   ========================================================================== */
+.clean-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.clean-list li {
+  display: grid;
+  grid-template-columns: 92px minmax(0, 1fr);
+  gap: 12px;
+  align-items: baseline;
+  font-size: 14.5px;
+}
+
+.clean-list .meta {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.clean-list .sub {
+  color: var(--text-muted);
+  font-size: 13.8px;
+}
+
+.edu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.edu-school {
+  font-weight: 700;
+  font-size: 15.5px;
+  color: #111827;
+}
+
+.edu-time {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  color: var(--text-muted);
+}
+
+.edu-detail {
+  margin: 4px 0 0;
+  font-size: 14.5px;
+  color: var(--text-muted);
+}
+
+.skills-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14.5px;
+}
+
+.skills-lines p {
+  margin: 0;
+}
+
+.skills-lines strong {
+  color: #111827;
+}
+
+/* ==========================================================================
+   Footer
+   ========================================================================== */
+.site-footer {
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 13px;
+  color: var(--text-light);
+}
+
+/* ==========================================================================
+   响应式（移动端单列优雅适配）
+   ========================================================================== */
+@media (max-width: 720px) {
+  .page-wrap {
+    padding: 18px 16px 48px;
+  }
+
+  .top-nav {
+    justify-content: center;
+    gap: 14px;
+    font-size: 13.5px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .hero-photo {
+    order: -1;
+    width: 156px;
+    margin: 0 auto;
+  }
+
+  .hero-name {
+    text-align: center;
+    font-size: 27px;
+  }
+
+  .hero-links {
+    justify-content: center;
+  }
+
+  .pub-row {
+    grid-template-columns: 1fr;
+    gap: 14px;
+    margin: 0;
+    padding: 12px;
+  }
+
+  .news-item,
+  .clean-list li {
+    grid-template-columns: 1fr;
+    gap: 2px;
+  }
+}
